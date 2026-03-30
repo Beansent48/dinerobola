@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dinerobola"
+version = "0.1.0"
+description = "Football scouting recommendation package with replacement search and free-text player retrieval"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "sentence-transformers",
+]
+
+[tool.setuptools]
+packages = ["dinerobola"]
